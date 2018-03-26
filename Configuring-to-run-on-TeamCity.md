@@ -18,3 +18,8 @@ appropriate pane. An explanation of the command line is that it creates an ephem
 
 4. Schedule the build
 Add a new Trigger -> Schedule Trigger with an appropriate rate or cron expression.
+
+An example cron expression for reminders during work hours is:
+```
+Date/Time: Cron command: 0 0 08-18 * * 1-5 * (Server Time Zone - EST America/New York)
+```
